@@ -10,7 +10,7 @@ The test counts in the chapters come from the original build sessions. Each mile
 | 2 · Confirm or cancel a hold and recover a lost reply | [Request keys, confirmation, and cancellation](02-booking.md) |
 | 3 · Release abandoned holds | [Expiration across restarts and container replacement](03-expiration.md) |
 
-Codex used the installed `ca-design-proposal` skill under the developer’s standing authorization. The first milestone’s recording commit lists the skill files in `docs/recordings/skill-binding.json`. The recorded SHA-256 digest for `SKILL.md` is `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2`.
+Codex used the installed `design-proposal` skill under the developer’s standing authorization. The first milestone’s recording commit lists the skill files in `docs/recordings/skill-binding.json`. The recorded SHA-256 digest for `SKILL.md` is `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2`.
 
 > I authorize you to proceed from each completed proposal to implementation without
 > asking me for a separate approval. Record this as standing authorization from this

@@ -17,7 +17,7 @@ Upgrading should preserve reservations made with earlier versions. I’d also
 like to run the service in a container and keep those reservations when we
 replace the container.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal
