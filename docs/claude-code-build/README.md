@@ -17,7 +17,7 @@ The `claude` and `codex` branches share the `starter` tag. Each milestone has an
 ## How these recordings were made
 
 - **Recorded responses.** The chapters quote Claude Code’s proposals and implementation reports. The edited passages identify revisions by milestone and link to the published figures. The branch was named `claude/release` during the session.
-- **Prompts and authorization.** The prompt blocks use Claude Code’s `/ca-design-proposal` command. The developer gave standing authorization to implement each completed proposal.
+- **Prompts and authorization.** The prompt blocks use Claude Code’s `/design-proposal` command. The developer gave standing authorization to implement each completed proposal.
 - **Terminal checks and images.** Each chapter preserves the commands and output from its acceptance rehearsal. The proposal diagrams are available as SVG and PNG. The screenshots show the running service at the point described in their captions.
 
 ## Build environment
@@ -26,6 +26,6 @@ The `claude` and `codex` branches share the `starter` tag. Each milestone has an
 | --- | --- | --- |
 | Coding assistant | Claude Code 2.1.312 | `claude --version` during the build |
 | Model | Claude Opus 5.5 (`claude-opus-5-5`) | Recorded session environment |
-| Design Proposal skill | `ca-design-proposal:v1` · `SKILL.md` SHA-256 `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2` | Installed marker and skill file |
+| Skill | Design Proposal | `SKILL.md` SHA-256 `53aa66d233dd8cd4b0ecbcbbe846580db2cbfa0eed1d80da915dfefef9c240b2` |
 | Python, FastAPI, pytest | 3.12.13, 0.162.4, 9.2.0 | [Python version](../../.python-version) and [dependency lock](../../uv.lock) |
 | Screenshots | Headless Chrome | Recorded acceptance rehearsals |
