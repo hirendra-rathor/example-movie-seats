@@ -12,7 +12,7 @@ uv run --locked python -m pytest -q
 
 You should see `2 passed`. The starter serves a placeholder page and a health endpoint.
 
-Open this starter checkout in your coding assistant. The prompts below use `/ca-design-proposal` for Claude Code. In Codex, use `$ca-design-proposal` in its place, or copy the [prompts formatted for Codex](../../../blob/codex/docs/build-prompts.md).
+Open this starter checkout in your coding assistant. The prompts below use `/design-proposal` for Claude Code. In Codex, use `$design-proposal` in its place.
 
 Review the proposal and its diagrams and ask for any revisions. When the design fits, reply, “Approved. Implement this milestone and run its checks.” Before pasting the next prompt, try the new behavior from a terminal and run `uv run --locked python -m pytest -q`.
 
@@ -32,7 +32,7 @@ every seat it requested or no seats at all. When a hold succeeds, I’d like
 the service to return a reservation ID the caller can use to look up the
 reservation, even after the service restarts.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 2. Confirm or cancel a hold and recover a lost reply
@@ -49,7 +49,7 @@ original hold, the caller should be able to find out whether its seats were
 held and recover the reservation ID. It should also be safe to repeat a
 confirmation or cancellation.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 3. Release abandoned holds
@@ -69,5 +69,5 @@ Upgrading should preserve reservations made with earlier versions. I’d also
 like to run the service in a container and keep those reservations when we
 replace the container.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
