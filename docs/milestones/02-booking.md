@@ -14,7 +14,7 @@ original hold, the caller should be able to find out whether its seats were
 held and recover the reservation ID. It should also be safe to repeat a
 confirmation or cancellation.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal

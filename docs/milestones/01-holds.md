@@ -16,7 +16,7 @@ every seat it requested or no seats at all. When a hold succeeds, I’d like
 the service to return a reservation ID the caller can use to look up the
 reservation, even after the service restarts.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal
