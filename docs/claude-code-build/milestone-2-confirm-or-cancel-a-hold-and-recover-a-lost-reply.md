@@ -25,10 +25,10 @@ original hold, the caller should be able to find out whether its seats were
 held and recover the reservation ID. It should also be safe to repeat a
 confirmation or cancellation.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
-*Editorial note.* Claude Code invoked the Design Proposal skill (`ca-design-proposal`) through
+*Editorial note.* Claude Code invoked the Design Proposal skill (`design-proposal`) through
 its skill tool with the argument `Milestone 2 of docs/build-prompts.md: Confirm or cancel a hold
 and recover a lost reply`, and the proposal answers the prompt above. The comparison baseline
 was the milestone 1 implementation.

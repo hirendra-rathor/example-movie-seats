@@ -27,10 +27,10 @@ Upgrading should preserve reservations made with earlier versions. I’d also
 like to run the service in a container and keep those reservations when we
 replace the container.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
-*Editorial note.* Claude Code invoked the Design Proposal skill (`ca-design-proposal`) through
+*Editorial note.* Claude Code invoked the Design Proposal skill (`design-proposal`) through
 its skill tool with the argument `Milestone 3 of docs/build-prompts.md: Release abandoned holds`,
 and the proposal answers the prompt above. The comparison baseline was the milestone 2
 implementation.

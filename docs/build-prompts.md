@@ -1,6 +1,6 @@
 # Movie Seats prompts used by Claude Code
 
-The prompts below use Claude Code’s `/ca-design-proposal` command. Follow the [setup instructions on `main`](../../../blob/main/docs/build-prompts.md#set-up-the-dev-environment) to clone the starter and run its tests.
+The prompts below use Claude Code’s `/design-proposal` command. Follow the [setup instructions on `main`](../../../blob/main/docs/build-prompts.md#set-up-the-dev-environment) to clone the starter and run its tests.
 
 ## 1. Hold a complete selection of seats
 
@@ -18,7 +18,7 @@ every seat it requested or no seats at all. When a hold succeeds, I’d like
 the service to return a reservation ID the caller can use to look up the
 reservation, even after the service restarts.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 2. Confirm or cancel a hold and recover a lost reply
@@ -35,7 +35,7 @@ original hold, the caller should be able to find out whether its seats were
 held and recover the reservation ID. It should also be safe to repeat a
 confirmation or cancellation.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 3. Release abandoned holds
@@ -55,5 +55,5 @@ Upgrading should preserve reservations made with earlier versions. I’d also
 like to run the service in a container and keep those reservations when we
 replace the container.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```

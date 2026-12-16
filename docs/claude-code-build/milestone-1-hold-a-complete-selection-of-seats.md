@@ -27,10 +27,10 @@ every seat it requested or no seats at all. When a hold succeeds, I’d like
 the service to return a reservation ID the caller can use to look up the
 reservation, even after the service restarts.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
-*Editorial note.* Claude Code invoked the Design Proposal skill (`ca-design-proposal`) through its
+*Editorial note.* Claude Code invoked the Design Proposal skill (`design-proposal`) through its
 skill tool with the argument `Milestone 1 of docs/build-prompts.md: Hold a complete selection of
 seats`, and the proposal answers the prompt above.
 
